@@ -1,0 +1,13 @@
+article{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.kartya{
+    border: 1px black solid;
+    padding: 10px;
+    
+}
+img{
+    width: 100%;
+}

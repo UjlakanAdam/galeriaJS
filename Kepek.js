@@ -1,19 +1,18 @@
-import Kep from "./Kep.js";
+import  Kep  from "./Kep.js";
 
 export default class Kepek {
-    #lista = [];
-
-    constructor(lista, szuloELEM) {
+    #adat=[];
+    constructor(adat, szuloELEM) {
         this.szuloELEM = szuloELEM;
-        this.#lista = lista;
-
+        console.log(this.szuloELEM)
+        this.#adat=adat;
         this.megjelenit();
     }
-
+    
     megjelenit() {
-        this.#lista.forEach((elem, index) => {
-            new Kep(elem, index, this.szuloELEM);
-        });
+      this.#adat.forEach((adat,index)=>{
+        new Kep(adat, index, this.szuloELEM )
+      })
     }
 }
 
